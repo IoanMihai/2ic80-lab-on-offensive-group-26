@@ -6,10 +6,10 @@ A single, automated man-in-the-middle pipeline on a switched LAN, implemented in
 
 | Component | Owner | Status |
 |---|---|---|
-| ARP poisoning (`src/arp_poison.py`) | **Mihai Ioan** |
-| DNS spoofing (`src/dns_spoof.py`) | **Alexandru Toma** |
-| SSL strip (`src/ssl_strip.py`) | **Raul Mociornita + Vladimir Zsehranszky** |
-| Orchestrator (`src/main.py`) | **Shared** | Runs ARP; wires in the rest |
+| ARP poisoning (`src/arp_poison.py`) | **Mihai Ioan** | Not finished yet |
+| DNS spoofing (`src/dns_spoof.py`) | **Alexandru Toma** | Not finished yet |
+| SSL strip (`src/ssl_strip.py`) | **Raul Mociornita + Vladimir Zsehranszky** | Not finished yet |
+| Orchestrator (`src/main.py`) | **Shared** | Not finished yet |
 
 ## Repository layout
 
