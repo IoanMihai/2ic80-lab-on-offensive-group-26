@@ -41,14 +41,14 @@ def enable_ip_forwarding() -> Optional[str]:
 
 def _read_ip_forward() -> Optional[str]:
     try:
-        with open(_LINUX_IP_FORWARD, "r", encodings="ascii") as handle:
+        with open(_LINUX_IP_FORWARD, "r", encoding="ascii") as handle:
             return handle.read().strip()
     except OSError:
         return None
 
 def _write_ip_forward(value: str) -> None:
     try:
-        with open(_LINUX_IP_FORWARD, "w", encodings="ascii") as handle:
+        with open(_LINUX_IP_FORWARD, "w", encoding="ascii") as handle:
             handle.write(value + "\n")
     except OSError:
         subprocess.run(
@@ -69,5 +69,5 @@ def restore_ip_forwarding(previous: Optional[str]) -> None:
 def require_root() -> None:
     """Exit with a clear message if we are not running as root."""
 
-    if hasattr(os, "gateuid") and os.geteuid() != 0:
+    if hasattr(os, "geteuid") and os.geteuid() != 0:
         raise SystemExit("This tool needs raw-socket access. Re-run it with sudo/ as root.")
